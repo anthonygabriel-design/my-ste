@@ -1,0 +1,29 @@
+LEO MOVEIS — FRONTEND ESTATICO PARA VERCEL
+
+ESTRUTURA
+- index.html: pagina inicial da loja
+- css/style.css: estilos responsivos
+- js/app.js: busca, filtro e carrinho demonstrativo
+
+PUBLICAR NA VERCEL
+1. Extraia este ZIP.
+2. Envie os arquivos e pastas para a raiz do repositorio GitHub.
+   IMPORTANTE: index.html deve ficar na raiz, nao dentro de outra pasta.
+3. Na Vercel, importe o repositorio.
+4. Em Framework Preset, selecione Other.
+5. Build Command: deixe vazio.
+6. Output Directory: deixe como . (ou ./).
+7. Deploy.
+
+IMPORTANTE SOBRE O SISTEMA JAVA
+Este pacote e o FRONTEND visual estatico que a Vercel consegue servir.
+O carrinho funciona no navegador usando localStorage e o pedido abre WhatsApp.
+Login, cadastro real, estoque, vendas e banco de dados NAO ficam ativos apenas com este HTML.
+Essas funcoes dependem do backend Spring Boot do projeto original, que deve ser hospedado
+em um servico que execute Java (por exemplo Render/Railway/Fly.io) e depois conectado
+a este frontend por API. A Vercel nao executa diretamente uma aplicacao Spring Boot tradicional.
+
+PERSONALIZAR
+- Troque o numero 5587999990000 em js/app.js pelo WhatsApp correto da loja.
+- Produtos, precos, descricoes e imagens estao no array "products" em js/app.js.
+- As imagens atuais sao demonstrativas e carregam da internet.

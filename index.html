@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Léo Móveis — móveis planejados para transformar seu ambiente.">
+  <title>Léo Móveis | Móveis planejados</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="top-strip">Projetos pensados para sua casa • Atendimento personalizado</div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Léo Móveis - início"><span class="brand-mark">L</span><span>LÉO <b>MÓVEIS</b><small>PLANEJADOS & DESIGN</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#inicio">Início</a><a href="#colecoes">Ambientes</a><a href="#catalogo">Catálogo</a><a href="#sobre">Sobre nós</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchFocus" aria-label="Buscar">⌕</button>
+      <a class="cart-link" href="#carrinho">Sacola <span id="cartCount">0</span></a>
+      <a class="btn btn-dark btn-small" href="#contato">Fale conosco</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow light">DESIGN QUE ACOLHE</span>
+        <h1>Seu espaço.<br><em>Seu jeito de viver.</em></h1>
+        <p>Móveis planejados que unem beleza, funcionalidade e personalidade em cada detalhe.</p>
+        <div class="hero-actions"><a class="btn btn-light" href="#catalogo">Explorar coleção <span>↗</span></a><a class="text-link light-link" href="#sobre">Conheça a Léo Móveis</a></div>
+      </div>
+      <div class="hero-image" role="img" aria-label="Sala contemporânea com móveis em madeira"></div>
+      <div class="hero-note"><strong>01 / 03</strong><span>Ambientes feitos para você</span></div>
+    </section>
+
+    <section class="trust-row">
+      <div><strong>✳</strong><span>Projeto personalizado</span></div><div><strong>⌂</strong><span>Funcionalidade em cada espaço</span></div><div><strong>◇</strong><span>Acabamento de qualidade</span></div><div><strong>♡</strong><span>Atendimento próximo</span></div>
+    </section>
+
+    <section class="section container" id="colecoes">
+      <div class="section-heading"><div><span class="eyebrow">ENCONTRE SEU AMBIENTE</span><h2>Inspiração para <em>cada canto.</em></h2></div><p>Da cozinha ao quarto, soluções que aproveitam cada espaço e refletem seu estilo.</p></div>
+      <div class="category-grid">
+        <a class="category-card cat-kitchen" href="#catalogo" data-category="Cozinha"><span>01</span><b>Cozinhas</b><small>Praticidade para o dia a dia ↗</small></a>
+        <a class="category-card cat-bedroom" href="#catalogo" data-category="Quarto"><span>02</span><b>Quartos</b><small>Seu refúgio particular ↗</small></a>
+        <a class="category-card cat-living" href="#catalogo" data-category="Sala"><span>03</span><b>Salas</b><small>Conforto para compartilhar ↗</small></a>
+        <a class="category-card cat-office" href="#catalogo" data-category="Escritório"><span>04</span><b>Escritórios</b><small>Ideias que fluem ↗</small></a>
+      </div>
+    </section>
+
+    <section class="featured">
+      <div class="container featured-inner"><div><span class="eyebrow light">FEITO PARA DURAR</span><h2>Mais que móveis.<br><em>Um novo jeito de morar.</em></h2><p>Planejamento inteligente, estética atemporal e soluções que acompanham sua rotina.</p><a class="btn btn-outline-light" href="#contato">Comece seu projeto ↗</a></div><div class="featured-photo"></div></div>
+    </section>
+
+    <section class="section container" id="catalogo">
+      <div class="section-heading"><div><span class="eyebrow">ESCOLHAS LÉO MÓVEIS</span><h2>Peças que fazem <em>sentido.</em></h2></div><p>Explore algumas ideias para transformar seu ambiente.</p></div>
+      <div class="catalog-tools"><label class="search-box">⌕ <input id="searchInput" type="search" placeholder="Buscar produto..."></label><select id="categoryFilter" aria-label="Filtrar por ambiente"><option value="">Todos os ambientes</option><option>Cozinha</option><option>Quarto</option><option>Sala</option><option>Escritório</option></select></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="demo-note">Catálogo demonstrativo. Produtos, valores e disponibilidade podem ser personalizados pela loja.</p>
+    </section>
+
+    <section class="about-section" id="sobre"><div class="about-image"></div><div class="about-copy"><span class="eyebrow">NOSSA ESSÊNCIA</span><h2>O cuidado está<br>em <em>cada detalhe.</em></h2><p>A Léo Móveis acredita que um ambiente bem planejado transforma a rotina. Por isso, cada escolha considera suas necessidades, seu espaço e seu estilo.</p><p>Nosso objetivo é criar móveis que façam parte de bons momentos, com beleza e funcionalidade.</p><a class="text-link" href="#contato">Vamos conversar? ↗</a></div></section>
+
+    <section class="contact-section" id="contato"><div class="container contact-inner"><div><span class="eyebrow light">VAMOS TIRAR SUA IDEIA DO PAPEL?</span><h2>Seu próximo ambiente<br>começa com uma <em>conversa.</em></h2></div><a class="btn btn-light" href="https://wa.me/5587999990000" target="_blank" rel="noopener">Conversar pelo WhatsApp ↗</a></div></section>
+  </main>
+
+  <footer class="footer"><div class="container footer-main"><a class="brand brand-footer" href="#inicio"><span class="brand-mark">L</span><span>LÉO <b>MÓVEIS</b><small>PLANEJADOS & DESIGN</small></span></a><p>Móveis planejados para viver<br>bem em cada espaço.</p><div><b>Explore</b><a href="#colecoes">Ambientes</a><a href="#catalogo">Catálogo</a><a href="#sobre">Sobre nós</a></div><div><b>Atendimento</b><a href="#contato">Fale conosco</a><span>Segunda a sábado</span></div></div><div class="container footer-bottom"><span>© 2026 Léo Móveis. Todos os direitos reservados.</span><span>Design pensado para sua casa.</span></div></footer>
+
+  <div class="cart-drawer" id="cartDrawer" aria-hidden="true"><div class="drawer-head"><h3>Sua sacola</h3><button id="closeCart" aria-label="Fechar">✕</button></div><div id="cartItems" class="cart-items"></div><div class="drawer-bottom"><div class="total-line"><span>Total estimado</span><strong id="cartTotal">R$ 0,00</strong></div><button class="btn btn-dark full" id="checkoutBtn">Solicitar orçamento pelo WhatsApp ↗</button><small>O envio do pedido depende da confirmação da loja.</small></div></div>
+  <div class="overlay" id="overlay"></div>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
