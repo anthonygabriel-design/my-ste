@@ -1,0 +1,7 @@
+target/
+data/
+uploads/
+backups/
+.idea/
+*.iml
+.vscode/
